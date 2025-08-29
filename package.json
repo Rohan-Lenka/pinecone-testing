@@ -6,7 +6,12 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "preinstall": "npx only-allow pnpm"
+  },
+  "engines": {
+    "npm": "please-use-pnpm",
+    "pnpm": ">=8.0.0"
   },
   "dependencies": {
     "@pinecone-database/pinecone": "^6.1.2",
@@ -23,6 +28,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "15.5.2",
+    "only-allow": "^1.2.1",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

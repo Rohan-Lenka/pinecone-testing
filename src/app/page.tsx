@@ -25,7 +25,7 @@ export default function Home() {
     const array = res.data.array
     // console.log(array)
     array.forEach((hit: any) => {
-      console.log(`id: ${hit._id}, score: ${hit._score}, category: ${hit.fields.category}, text: ${hit.fields.chunk_text}`);
+      console.log(`id: ${hit._id}, score: ${hit._score}, subject: ${hit.fields.subject}, text: ${hit.fields.content}, communicator: ${hit.fields.communicator}, type: ${hit.fields.type}`);
     })
   }
 
