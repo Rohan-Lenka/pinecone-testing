@@ -36,5 +36,11 @@ export default function Home() {
       <button className="bg-red-200 text-black cursor-pointer mr-2 p-2" onClick={setData}>Set Data</button>
       <button className="bg-red-200 text-black cursor-pointer p-2" onClick={query}>Query</button>
     </div>
+    <div>
+    <div className="ml-10 border-2 border-blue-300 p-5 text-blue-300 hover:border-violet-300 hover:[&>p]:text-violet-300 duration-200 [&>p]:duration-200">
+      <p>Hello there !</p>
+      <p>I am Rohan Lenka</p>
+    </div>
+    </div>
   </div>
 }
